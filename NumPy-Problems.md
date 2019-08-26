@@ -16,5 +16,4 @@
 * > Considering a four dimensions array, how to get sum over the last two axis at once?
 * Consider an array of dimension (5,5,3), how to mulitply it by an array with dimensions (5,5)?
 * Extract all the contiguous 3x3 blocks from a random 10x10 matrix
-* > How to compute averages using a sliding window over an array?
-* Consider a 16x16 array, how to get the block-sum (block size is 4x4)?
+* > Consider a 16x16 array, how to get the block-sum (block size is 4x4)?
